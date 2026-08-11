@@ -1,1 +1,601 @@
-
+product_id,product_name,category,brand,price,rating,popularity_score,discount_percent,emoji
+1,Harvest Gold White Sandwich Bread 400g,Bakery,Harvest Gold,40.0,4.8,98,0,🍞
+2,Britannia Brown Bread 400g,Bakery,Britannia,48.0,4.7,95,0,🍞
+3,English Oven Garlic Bread 200g,Bakery,English Oven,65.0,4.6,90,8,🍞
+4,Harvest Gold 100% Atta Whole Wheat Bread 400g,Bakery,Harvest Gold,50.0,4.8,96,5,🍞
+5,English Oven Pizza Base Crusts 2pcs,Bakery,English Oven,45.0,4.7,92,5,🍕
+6,Fresh Milk Pav 6pcs,Bakery,Harvest Gold,25.0,4.8,94,5,🥛
+7,Amul Pasteurised Salted Butter 100g,Dairy,Amul,58.0,4.9,99,0,🧈
+8,Amul Pasteurised Salted Butter 500g,Dairy,Amul,275.0,4.9,98,15,🧈
+9,Amul Taaza Toned Fresh Milk 500ml,Dairy,Amul,28.0,4.9,100,0,🥛
+10,Amul Gold Full Cream Milk 1L,Dairy,Amul,66.0,4.9,99,15,🥛
+11,Britannia Processed Cheese Slices 200g (10s),Dairy,Britannia,145.0,4.8,96,10,🧀
+12,Amul Processed Cheese Block 200g,Dairy,Amul,135.0,4.7,94,0,🧀
+13,Amul Diced Mozzarella Cheese 200g,Dairy,Amul,140.0,4.8,97,0,🧀
+14,Mother Dairy Classic Fresh Curd (Dahi) 400g,Dairy,Mother Dairy,45.0,4.8,96,0,🥣
+15,Amul Malai Paneer 200g,Dairy,Amul,92.0,4.8,98,5,🧀
+16,Gowardhan Pure Cow Ghee 500ml,Dairy,Gowardhan,365.0,4.9,97,5,🫙
+17,Epigamia Greek Yogurt Plain 100g,Dairy,Epigamia,50.0,4.7,90,15,🥣
+18,Epigamia Greek Yogurt Blueberry 85g,Dairy,Epigamia,60.0,4.6,88,15,🥣
+19,Farm Fresh White Eggs 6pcs,Breakfast,Farm Fresh,48.0,4.9,99,0,🥚
+20,Organic Farm Brown Eggs 6pcs,Breakfast,Farm Fresh,75.0,4.8,95,15,🥚
+21,Kissan Mixed Fruit Jam 500g,Breakfast,Kissan,165.0,4.9,98,5,🍓
+22,Kissan Mango Sweet Jam 500g,Breakfast,Kissan,160.0,4.7,90,15,🍓
+23,Nutella Hazelnut Cocoa Spread 350g,Breakfast,Nutella,380.0,4.9,99,10,🥜
+24,Pintola Crunchy Peanut Butter 1kg,Breakfast,Pintola,349.0,4.8,96,5,🧈
+25,Kellogg's Original Corn Flakes 475g,Breakfast,Kellogg's,195.0,4.8,97,10,🛒
+26,Kellogg's Chocos Cereal 375g,Breakfast,Kellogg's,185.0,4.8,96,15,🥣
+27,Quaker Rolled Oats 1kg,Breakfast,Quaker,190.0,4.8,96,8,🥣
+28,Saffola Pure Honey 500g,Breakfast,Saffola,210.0,4.8,94,0,🍯
+29,True Elements Chia Seeds 250g,Breakfast,True Elements,180.0,4.7,91,5,🌾
+30,True Elements Raw Almonds 250g,Breakfast,True Elements,260.0,4.8,93,10,🥜
+31,Driscoll's Fresh Berries Mix 125g,Breakfast,Driscoll's,280.0,4.8,90,8,🛒
+32,Aashirvaad Shudh Chakki Atta 5kg,Instant Food,Aashirvaad,240.0,4.9,100,8,🌾
+33,Fortune Sunlite Sunflower Oil 1L,Instant Food,Fortune,145.0,4.8,97,5,🫙
+34,Fortune Premium Kachi Ghani Mustard Oil 1L,Instant Food,Fortune,160.0,4.8,96,5,🫙
+35,India Gate Basmati Rice Feast 1kg,Instant Food,India Gate,140.0,4.8,98,8,🌾
+36,Tata Sampann Unpolished Toor Dal 1kg,Instant Food,Tata Sampann,165.0,4.9,97,0,🫘
+37,Tata Sampann Moong Dal 1kg,Instant Food,Tata Sampann,150.0,4.8,95,0,🫘
+38,Tata Salt Vacuum Evaporated Iodized 1kg,Instant Food,Tata Salt,28.0,4.9,100,10,🛒
+39,Everest Turmeric Powder (Haldi) 200g,Instant Food,Everest,55.0,4.8,96,0,☁️
+40,Everest Red Chili Powder (Lal Mirch) 200g,Instant Food,Everest,65.0,4.8,96,8,🌶️
+41,Everest Garam Masala Powder 100g,Instant Food,Everest,78.0,4.8,95,8,☁️
+42,Mother's Recipe Mango Pickle 500g,Instant Food,Mother's Recipe,120.0,4.8,94,15,🫙
+43,Lijjat Punjabi Masala Papad 200g,Instant Food,Lijjat,70.0,4.9,98,8,🫓
+44,Del Monte Durum Wheat Penne Pasta 500g,Instant Food,Del Monte,105.0,4.7,92,0,🍝
+45,Barilla Durum Wheat Fusilli Pasta 500g,Instant Food,Barilla,160.0,4.8,93,10,🍝
+46,Del Monte Pizza & Pasta Tomato Sauce 300g,Instant Food,Del Monte,125.0,4.7,91,15,🍝
+47,Keya Italian Dried Oregano Seasoning 50g,Instant Food,Keya,99.0,4.8,94,0,🌿
+48,Keya Chili Flakes Seasoning 50g,Instant Food,Keya,85.0,4.7,92,10,🌶️
+49,Urban Platter Black Sliced Olives 340g,Instant Food,Urban Platter,195.0,4.6,88,0,🫒
+50,Maggi 2-Minute Masala Instant Noodles 420g,Instant Food,Maggi,96.0,4.9,100,15,🍜
+51,Kissan Fresh Tomato Ketchup 950g,Instant Food,Kissan,135.0,4.8,97,8,🍅
+52,FunFoods Veg Mayonnaise Original 250g,Instant Food,FunFoods,89.0,4.8,96,15,🥣
+53,Ching's Secret Dark Soy Sauce 210ml,Instant Food,Ching's Secret,65.0,4.7,92,8,🥫
+54,Ching's Secret Schezwan Chili Sauce 250g,Instant Food,Ching's Secret,85.0,4.8,95,15,🥫
+55,Tata Tea Gold Premium Leaf Tea 500g,Beverages,Tata Tea,310.0,4.9,98,5,☕
+56,Madhur Pure Refined Sugar 1kg,Beverages,Madhur,55.0,4.9,99,0,🍬
+57,Nescafé Classic Instant Coffee 100g Jar,Beverages,Nescafé,340.0,4.9,98,0,☕
+58,Coca-Cola Original Soft Drink 750ml,Beverages,Coca-Cola,40.0,4.9,99,5,🥤
+59,Thums Up Soft Drink 750ml,Beverages,Thums Up,40.0,4.9,98,8,🥤
+60,Sprite Lemon-Lime Soft Drink 750ml,Beverages,Sprite,40.0,4.8,96,0,🥤
+61,Real Fruit Power Mixed Fruit Juice 1L,Beverages,Real,125.0,4.7,93,5,🧃
+62,Hershey's Chocolate Syrup 623g,Beverages,Hershey's,230.0,4.8,95,0,🥤
+63,Red Bull Energy Drink 250ml Can,Beverages,Red Bull,125.0,4.8,96,10,🥤
+64,Kinley Club Soda 750ml,Beverages,Kinley,20.0,4.7,90,8,🥤
+65,Lay's India's Magic Masala Chips 50g,Snacks,Lay's,20.0,4.9,100,10,🍟
+66,Lay's Classic Salted Chips 50g,Snacks,Lay's,20.0,4.8,98,8,🍟
+67,Kurkure Masala Munch 90g,Snacks,Kurkure,20.0,4.8,97,5,🛒
+68,Doritos Cheese Nachos Chips 88g,Snacks,Doritos,50.0,4.7,94,8,🧀
+69,Veeba Cheese & Jalapeno Dip 250g,Snacks,Veeba,115.0,4.7,92,8,🧀
+70,Act II Butter Delite Instant Popcorn 150g,Snacks,Act II,45.0,4.8,95,5,🧈
+71,Parle-G Gold Gluco Biscuits 1kg,Snacks,Parle,120.0,4.9,100,8,🍪
+72,Britannia Good Day Cashew Biscuits 600g,Snacks,Britannia,135.0,4.8,96,0,🍪
+73,Britannia Rusk Cake Toast 200g,Snacks,Britannia,40.0,4.7,92,15,🍞
+74,Sunfeast Dark Fantasy Choco Fills 300g,Snacks,Sunfeast,150.0,4.9,98,5,🛒
+75,Cadbury Dairy Milk Silk Chocolate 150g,Snacks,Cadbury,175.0,4.9,100,15,🥛
+76,Nature Valley Oats & Honey Granola Bar 6s,Snacks,Nature Valley,220.0,4.7,90,5,🍯
+77,Yoga Bar Protein Bar Chocolate 6s,Snacks,Yoga Bar,299.0,4.8,92,5,🥤
+78,Solimo Disposable Plastic Party Cups 50pcs,Household,Amazon Brand,120.0,4.6,88,10,🥤
+79,Amul Vanilla Ice Cream Tub 1L,Frozen Food,Amul,180.0,4.8,95,10,🧴
+80,Kwality Wall's Chocolate Ice Cream Cone,Frozen Food,Kwality Wall's,45.0,4.8,94,8,🥤
+81,Baking Studio Fresh Chocolate Brownie 2pcs,Frozen Food,Baking Studio,110.0,4.8,93,15,🥤
+82,Shimla Fresh Red Apple 1kg,Fruits,Fresh Produce,180.0,4.7,95,5,🍎
+83,Robusta Fresh Banana 1 Dozen,Fruits,Fresh Produce,60.0,4.8,98,8,🍌
+84,Nagpur Juicy Oranges 1kg,Fruits,Fresh Produce,95.0,4.5,90,0,🍊
+85,Seedless Black Grapes 500g,Fruits,Fresh Produce,120.0,4.4,88,5,🍇
+86,Fresh Alphonso Mango 1kg,Fruits,Fresh Produce,450.0,4.9,99,0,🥭
+87,Fresh Lemon (Nimbu) 6pcs,Fruits,Fresh Produce,30.0,4.8,96,8,🍋
+88,Hybrid Red Tomatoes 1kg,Vegetables,Fresh Produce,38.0,4.6,98,10,🍅
+89,Fresh Red Onions 1kg,Vegetables,Fresh Produce,45.0,4.7,99,8,🧅
+90,Fresh New Crop Potatoes 1kg,Vegetables,Fresh Produce,32.0,4.8,100,0,🥔
+91,Green Capsicum (Shimla Mirch) 500g,Vegetables,Fresh Produce,55.0,4.5,90,5,🫑
+92,Fresh Green Chillies 100g,Vegetables,Fresh Produce,15.0,4.8,97,15,🛒
+93,Fresh Coriander (Dhaniya) 100g,Vegetables,Fresh Produce,15.0,4.8,98,8,🌿
+94,Fresh Ginger (Adrak) 250g,Vegetables,Fresh Produce,45.0,4.7,94,5,🛒
+95,Garlic (Lahsun) 200g,Vegetables,Fresh Produce,50.0,4.6,95,10,🧄
+96,Crisp Cucumber (Kheera) 500g,Vegetables,Fresh Produce,28.0,4.4,88,10,🥒
+97,Fresh Spinach (Palak) 250g,Vegetables,Fresh Produce,25.0,4.6,92,10,🥬
+98,Fresh Carrots (Gajar) 500g,Vegetables,Fresh Produce,35.0,4.5,89,5,🥕
+99,Safal Frozen Green Peas 500g,Vegetables,Safal,110.0,4.9,97,8,🫛
+100,Fresh Green Beans 250g,Vegetables,Fresh Produce,35.0,4.5,88,5,🫘
+101,Fresh Cauliflower (Gobi) 1pc,Vegetables,Fresh Produce,40.0,4.3,87,5,🥦
+102,Fresh Mint Leaves (Pudina) 100g,Vegetables,Fresh Produce,18.0,4.5,88,15,🌿
+103,Fresh Spring Onion 250g,Vegetables,Fresh Produce,30.0,4.6,89,15,🧅
+104,Button Mushrooms Pack 200g,Vegetables,Fresh Produce,65.0,4.6,91,8,🍄
+105,Veeba French Salad Dressing 250g,Instant Food,Veeba,125.0,4.6,88,15,🥗
+106,"Pampers All-round Protection Diapers (M, 44s)",Baby Care,Pampers,749.0,4.9,98,10,👶
+107,Huggies Gentle Baby Wipes (72 Wipes),Baby Care,Huggies,160.0,4.9,97,15,🧻
+108,Himalaya Diaper Rash Cream 50g,Baby Care,Himalaya,110.0,4.8,94,10,👶
+109,Mee Mee Waterproof Baby Changing Mat,Baby Care,Mee Mee,299.0,4.7,90,8,🧺
+110,Mothercare Diaper Organizer Bag,Baby Care,Mothercare,599.0,4.7,88,5,👶
+111,Johnson's No More Tears Baby Shampoo 200ml,Baby Care,Johnson's,215.0,4.8,95,5,☕
+112,Johnson's Gentle Baby Body Wash 200ml,Baby Care,Johnson's,220.0,4.8,94,15,🧼
+113,Sebamed Baby Lotion Moisturizing 200ml,Baby Care,Sebamed,510.0,4.7,92,10,🧴
+114,Mee Mee Gentle Baby Safety Comb & Brush,Baby Care,Mee Mee,145.0,4.6,88,0,🪮
+115,Johnson's Gentle Baby Powder 200g,Baby Care,Johnson's,195.0,4.8,93,0,☁️
+116,Nestlé Cerelac Wheat Apple Cereal Stage 1 300g,Baby Care,Nestlé,245.0,4.9,98,0,🥣
+117,Mee Mee Soft Silicone Baby Spoons 2s,Baby Care,Mee Mee,180.0,4.7,90,5,🥄
+118,Chicco Waterproof Baby Bibs 3s,Baby Care,Chicco,250.0,4.7,89,5,👶
+119,Mee Mee Feeding Baby Bowls Set,Baby Care,Mee Mee,299.0,4.6,88,10,🥣
+120,Philips Avent Anti-Colic Baby Bottle 260ml,Baby Care,Philips Avent,495.0,4.8,95,15,🍼
+121,Chicco Baby Bottle Liquid Cleanser 500ml,Baby Care,Chicco,320.0,4.8,92,0,🍼
+122,Mee Mee Bottle Cleaning Brush,Baby Care,Mee Mee,160.0,4.6,89,10,🍼
+123,Lizol Disinfectant Surface Floor Cleaner Citrus 1L,Cleaning,Lizol,215.0,4.8,97,10,🧹
+124,Scotch-Brite Butterfly Mop & Refill,Cleaning,Scotch-Brite,599.0,4.7,92,15,🧈
+125,Colin Glass and Surface Cleaner Spray 500ml,Cleaning,Colin,105.0,4.7,94,10,🧹
+126,Houseguard Heavy Duty Floor Wipes 30s,Cleaning,Houseguard,140.0,4.6,88,15,🧻
+127,Scotch-Brite Kitchen & Cleaning Gloves 1 Pair,Cleaning,Scotch-Brite,130.0,4.7,91,8,🧤
+128,Vim Lemon Dishwash Gel Bottle 500ml,Cleaning,Vim,115.0,4.9,98,15,🍋
+129,Scotch-Brite Sponge Scrub Pad (3 pcs),Cleaning,Scotch-Brite,75.0,4.8,96,0,🧽
+130,Origami Kitchen Paper Towel Roll 2s,Cleaning,Origami,110.0,4.7,92,0,🧻
+131,Harpic Power Plus Toilet Cleaner Original 1L,Cleaning,Harpic,195.0,4.9,98,15,🫙
+132,Scotch-Brite Heavy Duty Toilet Brush,Cleaning,Scotch-Brite,180.0,4.7,92,8,🫙
+133,Domex Fresh Guard Bathroom Cleaner 750ml,Cleaning,Domex,145.0,4.7,91,8,🧹
+134,Surf Excel Easy Wash Detergent Powder 1kg,Cleaning,Surf Excel,145.0,4.9,99,0,☁️
+135,Ariel Matic Top Load Liquid Detergent 1L,Cleaning,Ariel,260.0,4.8,96,8,🧺
+136,Comfort After Wash Fabric Conditioner 860ml,Cleaning,Comfort,235.0,4.8,95,10,🧴
+137,Vanish Oxi Action Fabric Stain Remover 200g,Cleaning,Vanish,160.0,4.7,91,5,✨
+138,Houseguard Laundry Wash Bags 2s,Cleaning,Houseguard,180.0,4.6,88,10,🛍️
+139,Kuber Microfiber Cleaning Cloths 4pcs,Cleaning,Kuber,199.0,4.7,92,0,🧹
+140,Houseguard Garbage Bags Roll (30 pcs),Cleaning,Houseguard,120.0,4.6,90,8,🛍️
+141,Savlon Surface Disinfectant Spray 170g,Cleaning,Savlon,159.0,4.8,94,15,✨
+142,Head & Shoulders Anti-Dandruff Shampoo 340ml,Personal Care,Head & Shoulders,320.0,4.8,96,5,🧴
+143,L'Oreal Paris Total Repair 5 Conditioner 175ml,Personal Care,L'Oreal,225.0,4.7,93,15,🧴
+144,Streax Walnut Hair Serum 100ml,Personal Care,Streax,240.0,4.7,91,0,💧
+145,Parachute Advansed Coconut Hair Oil 300ml,Personal Care,Parachute,145.0,4.9,98,8,🫙
+146,Colgate Total Advanced Health Toothpaste 150g,Personal Care,Colgate,135.0,4.9,99,15,🪥
+147,Oral-B Soft Toothbrush 3s Pack,Personal Care,Oral-B,120.0,4.8,96,15,🧹
+148,Listerine Cool Mint Mouthwash 250ml,Personal Care,Listerine,165.0,4.8,94,5,🌿
+149,Colgate Dental Floss Mint 50m,Personal Care,Colgate,140.0,4.6,89,5,🌿
+150,Himalaya Purifying Neem Face Wash 150ml,Personal Care,Himalaya,180.0,4.8,96,8,🧼
+151,Pond's Super Light Gel Moisturizer 100g,Personal Care,Pond's,240.0,4.7,94,5,🧴
+152,Nivea Sun Protect Sunscreen SPF 50 125ml,Personal Care,Nivea,399.0,4.8,93,15,☀️
+153,The Derma Co 10% Niacinamide Face Serum 30ml,Personal Care,Derma Co,499.0,4.7,91,15,💧
+154,Dove Cream Beauty Bathing Bar 125g (3 Pack),Personal Care,Dove,210.0,4.8,96,0,🧴
+155,Nivea Deep Moisture Body Wash 250ml,Personal Care,Nivea,190.0,4.7,92,15,🧼
+156,Vaseline Cocoa Body Lotion 400ml,Personal Care,Vaseline,345.0,4.8,95,8,🧴
+157,Gillette Foamy Lemon Shaving Cream 200g,Personal Care,Gillette,140.0,4.8,94,10,🍋
+158,Gillette Mach3 Men's Shaving Razor,Personal Care,Gillette,399.0,4.8,95,0,🪒
+159,Nivea Deep Impact Aftershave Lotion 100ml,Personal Care,Nivea,260.0,4.7,90,0,🧴
+160,Dettol Liquid Handwash Pump Bottle 200ml,Personal Care,Dettol,90.0,4.9,98,8,🍼
+161,Dettol Liquid Handwash Refill 1.5L,Personal Care,Dettol,250.0,4.9,97,8,🧼
+162,Dettol Instant Hand Sanitizer 200ml,Personal Care,Dettol,100.0,4.8,94,5,🧴
+163,Origami Facial Tissue Box 200 Pulls,Personal Care,Origami,135.0,4.7,92,0,🧻
+164,Dettol Brown Bread 400g,Bakery,Dettol,47.0,4.6,77,0,🍞
+165,Dove Garlic Bread 200g,Bakery,Dove,73.0,4.8,99,5,🍞
+166,Surf Excel 100% Atta Whole Wheat Bread 400g,Bakery,Surf Excel,47.0,4.5,92,5,🍞
+167,Nestlé Pizza Base Crusts 2pcs,Bakery,Nestlé,44.0,4.8,88,5,🍕
+168,Colgate Fresh Milk Pav 6pcs,Bakery,Colgate,29.0,4.7,97,5,🥛
+169,Pampers Pasteurised Salted Butter 100g,Dairy,Pampers,65.0,4.5,96,10,🧈
+170,Amul Pasteurised Salted Butter 500g,Dairy,Amul,284.0,4.6,78,5,🧈
+171,Mother Dairy Taaza Toned Fresh Milk 500ml,Dairy,Mother Dairy,27.0,4.4,93,5,🥛
+172,Harvest Gold Gold Full Cream Milk 1L,Dairy,Harvest Gold,71.0,4.2,97,0,🥛
+173,Britannia Processed Cheese Slices 200g (10s),Dairy,Britannia,140.0,4.8,85,0,🧀
+174,Dettol Processed Cheese Block 200g,Dairy,Dettol,142.0,4.4,90,5,🧀
+175,Dove Diced Mozzarella Cheese 200g,Dairy,Dove,149.0,4.7,93,15,🧀
+176,Surf Excel Classic Fresh Curd (Dahi) 400g,Dairy,Surf Excel,44.0,4.5,88,5,🥣
+177,Nestlé Malai Paneer 200g,Dairy,Nestlé,85.0,4.7,86,15,🧀
+178,Colgate Pure Cow Ghee 500ml,Dairy,Colgate,374.0,4.8,76,0,🫙
+179,Pampers Greek Yogurt Plain 100g,Dairy,Pampers,46.0,4.7,100,0,🥣
+180,Amul Greek Yogurt Blueberry 85g,Dairy,Amul,58.0,4.3,89,5,🥣
+181,Mother Dairy White Eggs 6pcs,Breakfast,Mother Dairy,49.0,4.4,82,0,🥚
+182,Harvest Gold Organic Farm Brown Eggs 6pcs,Breakfast,Harvest Gold,77.0,4.8,92,0,🥚
+183,Britannia Mixed Fruit Jam 500g,Breakfast,Britannia,151.0,4.9,75,0,🍓
+184,Dettol Mango Sweet Jam 500g,Breakfast,Dettol,188.0,4.8,80,15,🍓
+185,Dove Hazelnut Cocoa Spread 350g,Breakfast,Dove,397.0,4.3,87,0,🥜
+186,Surf Excel Crunchy Peanut Butter 1kg,Breakfast,Surf Excel,331.0,4.2,87,10,🧈
+187,Nestlé Original Corn Flakes 475g,Breakfast,Nestlé,230.0,4.7,84,15,🛒
+188,Colgate Chocos Cereal 375g,Breakfast,Colgate,205.0,4.7,100,15,🥣
+189,Pampers Rolled Oats 1kg,Breakfast,Pampers,180.0,4.4,76,0,🥣
+190,Amul Pure Honey 500g,Breakfast,Amul,236.0,4.2,93,15,🍯
+191,Mother Dairy Chia Seeds 250g,Breakfast,Mother Dairy,189.0,4.8,80,0,🌾
+192,Harvest Gold Raw Almonds 250g,Breakfast,Harvest Gold,309.0,4.3,80,0,🥜
+193,Britannia Fresh Berries Mix 125g,Breakfast,Britannia,302.0,4.7,82,15,🛒
+194,Dettol Shudh Chakki Atta 5kg,Instant Food,Dettol,225.0,4.8,82,0,🌾
+195,Dove Sunlite Sunflower Oil 1L,Instant Food,Dove,157.0,4.5,93,10,🫙
+196,Surf Excel Premium Kachi Ghani Mustard Oil 1L,Instant Food,Surf Excel,189.0,4.3,97,10,🫙
+197,Nestlé Basmati Rice Feast 1kg,Instant Food,Nestlé,136.0,4.5,96,10,🌾
+198,Colgate Unpolished Toor Dal 1kg,Instant Food,Colgate,171.0,4.9,77,0,🫘
+199,Pampers Moong Dal 1kg,Instant Food,Pampers,156.0,4.9,78,0,🫘
+200,Amul Vacuum Evaporated Iodized 1kg,Instant Food,Amul,30.0,4.6,79,10,🛒
+201,Mother Dairy Turmeric Powder (Haldi) 200g,Instant Food,Mother Dairy,64.0,4.8,86,10,☁️
+202,Harvest Gold Red Chili Powder (Lal Mirch) 200g,Instant Food,Harvest Gold,62.0,4.8,97,10,🌶️
+203,Britannia Garam Masala Powder 100g,Instant Food,Britannia,85.0,4.9,95,0,☁️
+204,Dettol Mango Pickle 500g,Instant Food,Dettol,132.0,4.6,96,0,🫙
+205,Dove Punjabi Masala Papad 200g,Instant Food,Dove,83.0,4.3,78,0,🫓
+206,Surf Excel Durum Wheat Penne Pasta 500g,Instant Food,Surf Excel,118.0,4.3,84,5,🍝
+207,Nestlé Durum Wheat Fusilli Pasta 500g,Instant Food,Nestlé,178.0,4.3,95,10,🍝
+208,Colgate Pizza & Pasta Tomato Sauce 300g,Instant Food,Colgate,131.0,4.4,76,0,🍝
+209,Pampers Italian Dried Oregano Seasoning 50g,Instant Food,Pampers,108.0,4.8,76,0,🌿
+210,Amul Chili Flakes Seasoning 50g,Instant Food,Amul,85.0,4.3,83,5,🌶️
+211,Mother Dairy Black Sliced Olives 340g,Instant Food,Mother Dairy,219.0,4.6,88,0,🫒
+212,Harvest Gold 2-Minute Masala Instant Noodles 420g,Instant Food,Harvest Gold,90.0,4.9,97,5,🍜
+213,Britannia Fresh Tomato Ketchup 950g,Instant Food,Britannia,144.0,4.8,93,5,🍅
+214,Dettol Veg Mayonnaise Original 250g,Instant Food,Dettol,92.0,4.2,86,0,🏺
+215,Dove Dark Soy Sauce 210ml,Instant Food,Dove,76.0,4.3,82,0,🥫
+216,Surf Excel Schezwan Chili Sauce 250g,Instant Food,Surf Excel,86.0,4.6,88,5,🥫
+217,Nestlé Gold Premium Leaf Tea 500g,Beverages,Nestlé,365.0,4.4,80,5,☕
+218,Colgate Pure Refined Sugar 1kg,Beverages,Colgate,64.0,4.2,98,10,🍬
+219,Pampers Classic Instant Coffee 100g Jar,Beverages,Pampers,386.0,4.5,96,5,☕
+220,Amul Original Soft Drink 750ml,Beverages,Amul,39.0,4.8,78,15,🥤
+221,Mother Dairy Soft Drink 750ml,Beverages,Mother Dairy,46.0,4.8,82,5,🥤
+222,Harvest Gold Lemon-Lime Soft Drink 750ml,Beverages,Harvest Gold,46.0,4.5,84,5,🥤
+223,Britannia Fruit Power Mixed Fruit Juice 1L,Beverages,Britannia,121.0,4.7,87,10,🧃
+224,Dettol Chocolate Syrup 623g,Beverages,Dettol,226.0,4.2,99,10,🥤
+225,Dove Energy Drink 250ml Can,Beverages,Dove,126.0,4.6,96,10,🥤
+226,Surf Excel Club Soda 750ml,Beverages,Surf Excel,24.0,4.3,83,5,🥤
+227,Nestlé India's Magic Masala Chips 50g,Snacks,Nestlé,21.0,4.9,76,0,🍟
+228,Colgate Classic Salted Chips 50g,Snacks,Colgate,22.0,4.4,100,10,🍟
+229,Pampers Masala Munch 90g,Snacks,Pampers,21.0,4.9,78,15,🛒
+230,Amul Cheese Nachos Chips 88g,Snacks,Amul,58.0,4.3,76,15,🧀
+231,Mother Dairy Cheese & Jalapeno Dip 250g,Snacks,Mother Dairy,104.0,4.8,92,5,🧀
+232,Harvest Gold Butter Delite Instant Popcorn 150g,Snacks,Harvest Gold,45.0,4.2,96,10,🧈
+233,Britannia -G Gold Gluco Biscuits 1kg,Snacks,Britannia,130.0,4.7,78,10,🍪
+234,Dettol Good Day Cashew Biscuits 600g,Snacks,Dettol,142.0,4.7,85,15,🍪
+235,Dove Rusk Cake Toast 200g,Snacks,Dove,44.0,4.6,81,15,🍞
+236,Surf Excel Dark Fantasy Choco Fills 300g,Snacks,Surf Excel,165.0,4.5,98,5,🛒
+237,Nestlé Dairy Milk Silk Chocolate 150g,Snacks,Nestlé,190.0,4.4,92,0,🥛
+238,Colgate Oats & Honey Granola Bar 6s,Snacks,Colgate,218.0,4.3,100,10,🍯
+239,Pampers Protein Bar Chocolate 6s,Snacks,Pampers,311.0,4.5,81,15,🥤
+240,Amul Solimo Disposable Plastic Party Cups 50pcs,Household,Amul,137.0,4.9,98,5,🥤
+241,Mother Dairy Vanilla Ice Cream Tub 1L,Frozen Food,Mother Dairy,198.0,4.4,96,10,🧴
+242,Harvest Gold Chocolate Ice Cream Cone,Frozen Food,Harvest Gold,42.0,4.9,82,10,🥤
+243,Britannia Fresh Chocolate Brownie 2pcs,Frozen Food,Britannia,106.0,4.3,75,0,🥤
+244,Dettol Shimla Fresh Red Apple 1kg,Fruits,Dettol,175.0,4.5,99,0,🍎
+245,Dove Robusta Fresh Banana 1 Dozen,Fruits,Dove,62.0,4.8,93,5,🍌
+246,Surf Excel Nagpur Juicy Oranges 1kg,Fruits,Surf Excel,106.0,4.5,87,5,🍊
+247,Nestlé Seedless Black Grapes 500g,Fruits,Nestlé,113.0,4.7,99,0,🍇
+248,Colgate Fresh Alphonso Mango 1kg,Fruits,Colgate,510.0,4.4,100,15,🥭
+249,Pampers Fresh Lemon (Nimbu) 6pcs,Fruits,Pampers,27.0,4.4,78,15,🍋
+250,Amul Hybrid Red Tomatoes 1kg,Vegetables,Amul,36.0,4.5,91,10,🍅
+251,Mother Dairy Fresh Red Onions 1kg,Vegetables,Mother Dairy,53.0,4.8,94,15,🧅
+252,Harvest Gold Fresh New Crop Potatoes 1kg,Vegetables,Harvest Gold,37.0,4.6,80,15,🥔
+253,Britannia Green Capsicum (Shimla Mirch) 500g,Vegetables,Britannia,57.0,4.7,95,10,🫑
+254,Dettol Fresh Green Chillies 100g,Vegetables,Dettol,17.0,4.6,95,5,🛒
+255,Dove Fresh Coriander (Dhaniya) 100g,Vegetables,Dove,15.0,4.3,84,5,🌿
+256,Surf Excel Fresh Ginger (Adrak) 250g,Vegetables,Surf Excel,44.0,4.4,92,0,🛒
+257,Nestlé Garlic (Lahsun) 200g,Vegetables,Nestlé,47.0,4.4,97,5,🧄
+258,Colgate Crisp Cucumber (Kheera) 500g,Vegetables,Colgate,31.0,4.2,88,10,🥒
+259,Pampers Fresh Spinach (Palak) 250g,Vegetables,Pampers,27.0,4.5,81,15,🥬
+260,Amul Fresh Carrots (Gajar) 500g,Vegetables,Amul,36.0,4.7,97,0,🥕
+261,Mother Dairy Frozen Green Peas 500g,Vegetables,Mother Dairy,127.0,4.7,87,15,🫛
+262,Harvest Gold Fresh Green Beans 250g,Vegetables,Harvest Gold,32.0,4.4,99,15,🫘
+263,Britannia Fresh Cauliflower (Gobi) 1pc,Vegetables,Britannia,46.0,4.9,88,5,🥦
+264,Dettol Fresh Mint Leaves (Pudina) 100g,Vegetables,Dettol,19.0,4.4,90,0,🌿
+265,Dove Fresh Spring Onion 250g,Vegetables,Dove,30.0,4.7,100,15,🧅
+266,Surf Excel Button Mushrooms Pack 200g,Vegetables,Surf Excel,73.0,4.8,79,0,🍄
+267,Nestlé French Salad Dressing 250g,Instant Food,Nestlé,147.0,4.6,96,0,🥗
+268,"Colgate All-round Protection Diapers (M, 44s)",Baby Care,Colgate,693.0,4.5,89,5,👶
+269,Pampers Gentle Baby Wipes (72 Wipes),Baby Care,Pampers,146.0,4.5,81,15,🧻
+270,Amul Diaper Rash Cream 50g,Baby Care,Amul,110.0,4.7,87,10,👶
+271,Mother Dairy Waterproof Baby Changing Mat,Baby Care,Mother Dairy,337.0,4.8,83,0,🧺
+272,Harvest Gold Diaper Organizer Bag,Baby Care,Harvest Gold,624.0,4.7,76,10,👶
+273,Britannia No More Tears Baby Shampoo 200ml,Baby Care,Britannia,208.0,4.2,95,0,☕
+274,Dettol Gentle Baby Body Wash 200ml,Baby Care,Dettol,248.0,4.9,81,0,🧼
+275,Dove Baby Lotion Moisturizing 200ml,Baby Care,Dove,554.0,4.4,90,0,🧴
+276,Surf Excel Gentle Baby Safety Comb & Brush,Baby Care,Surf Excel,155.0,4.4,97,10,🪮
+277,Nestlé Gentle Baby Powder 200g,Baby Care,Nestlé,220.0,4.3,94,0,☁️
+278,Colgate Cerelac Wheat Apple Cereal Stage 1 300g,Baby Care,Colgate,278.0,4.3,84,0,🥣
+279,Pampers Soft Silicone Baby Spoons 2s,Baby Care,Pampers,193.0,4.9,93,15,🥄
+280,Amul Waterproof Baby Bibs 3s,Baby Care,Amul,255.0,4.7,77,5,👶
+281,Mother Dairy Feeding Baby Bowls Set,Baby Care,Mother Dairy,278.0,4.7,96,0,🥣
+282,Harvest Gold Anti-Colic Baby Bottle 260ml,Baby Care,Harvest Gold,564.0,4.6,76,10,🍼
+283,Britannia Baby Bottle Liquid Cleanser 500ml,Baby Care,Britannia,339.0,4.7,77,10,🍼
+284,Dettol Bottle Cleaning Brush,Baby Care,Dettol,145.0,4.5,90,0,🍼
+285,Dove Disinfectant Surface Floor Cleaner Citrus 1L,Cleaning,Dove,221.0,4.5,89,5,🧹
+286,Surf Excel Butterfly Mop & Refill,Cleaning,Surf Excel,617.0,4.7,95,10,🧈
+287,Nestlé Glass and Surface Cleaner Spray 500ml,Cleaning,Nestlé,114.0,4.8,99,15,🧹
+288,Colgate Heavy Duty Floor Wipes 30s,Cleaning,Colgate,146.0,4.8,93,10,🧻
+289,Pampers Kitchen & Cleaning Gloves 1 Pair,Cleaning,Pampers,130.0,4.4,77,10,🧤
+290,Amul Lemon Dishwash Gel Bottle 500ml,Cleaning,Amul,134.0,4.4,89,15,🍋
+291,Mother Dairy Sponge Scrub Pad (3 pcs),Cleaning,Mother Dairy,75.0,4.5,85,5,🧽
+292,Harvest Gold Kitchen Paper Towel Roll 2s,Cleaning,Harvest Gold,115.0,4.4,83,10,🧻
+293,Britannia Power Plus Toilet Cleaner Original 1L,Cleaning,Britannia,192.0,4.6,83,0,🫙
+294,Dettol Heavy Duty Toilet Brush,Cleaning,Dettol,190.0,4.3,82,15,🫙
+295,Dove Fresh Guard Bathroom Cleaner 750ml,Cleaning,Dove,152.0,4.7,97,15,🧹
+296,Surf Excel Easy Wash Detergent Powder 1kg,Cleaning,Surf Excel,159.0,4.5,100,0,☁️
+297,Nestlé Matic Top Load Liquid Detergent 1L,Cleaning,Nestlé,241.0,4.4,97,5,🧺
+298,Colgate After Wash Fabric Conditioner 860ml,Cleaning,Colgate,233.0,4.6,90,10,🧴
+299,Pampers Oxi Action Fabric Stain Remover 200g,Cleaning,Pampers,164.0,4.7,85,10,✨
+300,Amul Laundry Wash Bags 2s,Cleaning,Amul,200.0,4.4,83,5,🛍️
+301,Mother Dairy Microfiber Cleaning Cloths 4pcs,Cleaning,Mother Dairy,186.0,4.3,78,5,🧹
+302,Harvest Gold Garbage Bags Roll (30 pcs),Cleaning,Harvest Gold,115.0,4.7,83,10,🛍️
+303,Britannia Surface Disinfectant Spray 170g,Cleaning,Britannia,190.0,4.8,84,5,✨
+304,Dettol Anti-Dandruff Shampoo 340ml,Personal Care,Dettol,323.0,4.4,97,5,🧴
+305,Dove Paris Total Repair 5 Conditioner 175ml,Personal Care,Dove,221.0,4.9,92,10,🧴
+306,Surf Excel Walnut Hair Serum 100ml,Personal Care,Surf Excel,266.0,4.3,99,15,💧
+307,Nestlé Advansed Coconut Hair Oil 300ml,Personal Care,Nestlé,135.0,4.2,84,15,🫙
+308,Colgate Total Advanced Health Toothpaste 150g,Personal Care,Colgate,141.0,4.4,76,10,🪥
+309,Pampers Soft Toothbrush 3s Pack,Personal Care,Pampers,142.0,4.5,77,15,🧹
+310,Amul Cool Mint Mouthwash 250ml,Personal Care,Amul,173.0,4.6,96,0,🌿
+311,Mother Dairy Dental Floss Mint 50m,Personal Care,Mother Dairy,132.0,4.8,84,0,🌿
+312,Harvest Gold Purifying Neem Face Wash 150ml,Personal Care,Harvest Gold,216.0,4.3,99,15,🧼
+313,Britannia Super Light Gel Moisturizer 100g,Personal Care,Britannia,260.0,4.8,82,15,🧴
+314,Dettol Sun Protect Sunscreen SPF 50 125ml,Personal Care,Dettol,413.0,4.5,93,15,☀️
+315,Dove 10% Niacinamide Face Serum 30ml,Personal Care,Dove,495.0,4.6,94,0,💧
+316,Surf Excel Cream Beauty Bathing Bar 125g (3 Pack),Personal Care,Surf Excel,249.0,4.3,81,10,🧴
+317,Nestlé Deep Moisture Body Wash 250ml,Personal Care,Nestlé,209.0,4.3,80,0,🧼
+318,Colgate Cocoa Body Lotion 400ml,Personal Care,Colgate,327.0,4.5,97,15,🧴
+319,Pampers Foamy Lemon Shaving Cream 200g,Personal Care,Pampers,138.0,4.4,97,10,🍋
+320,Amul Mach3 Men's Shaving Razor,Personal Care,Amul,443.0,4.5,96,5,🪒
+321,Mother Dairy Deep Impact Aftershave Lotion 100ml,Personal Care,Mother Dairy,306.0,4.8,95,5,🧴
+322,Harvest Gold Liquid Handwash Pump Bottle 200ml,Personal Care,Harvest Gold,92.0,4.6,95,5,🍼
+323,Britannia Liquid Handwash Refill 1.5L,Personal Care,Britannia,293.0,4.8,77,0,🧼
+324,Dettol Instant Hand Sanitizer 200ml,Personal Care,Dettol,95.0,4.4,98,10,🧴
+325,Dove Facial Tissue Box 200 Pulls,Personal Care,Dove,139.0,4.5,84,15,🧻
+326,Surf Excel White Sandwich Bread 400g,Bakery,Surf Excel,47.0,4.6,90,15,🍞
+327,Nestlé Brown Bread 400g,Bakery,Nestlé,44.0,4.2,88,10,🍞
+328,Colgate Garlic Bread 200g,Bakery,Colgate,70.0,4.2,82,0,🍞
+329,Pampers 100% Atta Whole Wheat Bread 400g,Bakery,Pampers,60.0,4.7,83,0,🍞
+330,Amul Pizza Base Crusts 2pcs,Bakery,Amul,51.0,4.3,91,15,🍕
+331,Mother Dairy Fresh Milk Pav 6pcs,Bakery,Mother Dairy,29.0,4.3,93,15,🥛
+332,Harvest Gold Pasteurised Salted Butter 100g,Dairy,Harvest Gold,63.0,4.5,77,15,🧈
+333,Britannia Pasteurised Salted Butter 500g,Dairy,Britannia,276.0,4.4,96,0,🧈
+334,Dettol Taaza Toned Fresh Milk 500ml,Dairy,Dettol,32.0,4.4,97,15,🥛
+335,Dove Gold Full Cream Milk 1L,Dairy,Dove,65.0,4.9,99,0,🥛
+336,Surf Excel Processed Cheese Slices 200g (10s),Dairy,Surf Excel,150.0,4.4,85,0,🧀
+337,Nestlé Processed Cheese Block 200g,Dairy,Nestlé,161.0,4.5,91,0,🧀
+338,Colgate Diced Mozzarella Cheese 200g,Dairy,Colgate,154.0,4.6,88,0,🧀
+339,Pampers Classic Fresh Curd (Dahi) 400g,Dairy,Pampers,43.0,4.5,99,15,🥣
+340,Amul Malai Paneer 200g,Dairy,Amul,100.0,4.7,81,10,🧀
+341,Mother Dairy Pure Cow Ghee 500ml,Dairy,Mother Dairy,389.0,4.8,89,15,🫙
+342,Harvest Gold Greek Yogurt Plain 100g,Dairy,Harvest Gold,47.0,4.9,94,5,🥣
+343,Britannia Greek Yogurt Blueberry 85g,Dairy,Britannia,67.0,4.4,75,15,🥣
+344,Dettol White Eggs 6pcs,Breakfast,Dettol,45.0,4.9,78,15,🥚
+345,Dove Organic Farm Brown Eggs 6pcs,Breakfast,Dove,89.0,4.7,79,15,🥚
+346,Surf Excel Mixed Fruit Jam 500g,Breakfast,Surf Excel,195.0,4.4,97,10,🍓
+347,Nestlé Mango Sweet Jam 500g,Breakfast,Nestlé,164.0,4.5,90,5,🍓
+348,Colgate Hazelnut Cocoa Spread 350g,Breakfast,Colgate,394.0,4.3,81,5,🥜
+349,Pampers Crunchy Peanut Butter 1kg,Breakfast,Pampers,405.0,4.4,100,15,🧈
+350,Amul Original Corn Flakes 475g,Breakfast,Amul,195.0,4.8,83,0,🛒
+351,Mother Dairy Chocos Cereal 375g,Breakfast,Mother Dairy,182.0,4.4,93,15,🥣
+352,Harvest Gold Rolled Oats 1kg,Breakfast,Harvest Gold,220.0,4.5,90,10,🥣
+353,Britannia Pure Honey 500g,Breakfast,Britannia,210.0,4.7,87,15,🍯
+354,Dettol Chia Seeds 250g,Breakfast,Dettol,212.0,4.8,97,5,🌾
+355,Dove Raw Almonds 250g,Breakfast,Dove,279.0,4.4,99,15,🥜
+356,Surf Excel Fresh Berries Mix 125g,Breakfast,Surf Excel,256.0,4.7,97,15,🛒
+357,Nestlé Shudh Chakki Atta 5kg,Instant Food,Nestlé,244.0,4.7,95,5,🌾
+358,Colgate Sunlite Sunflower Oil 1L,Instant Food,Colgate,152.0,4.2,91,10,🫙
+359,Pampers Premium Kachi Ghani Mustard Oil 1L,Instant Food,Pampers,186.0,4.8,89,0,🫙
+360,Amul Basmati Rice Feast 1kg,Instant Food,Amul,148.0,4.5,98,5,🌾
+361,Mother Dairy Unpolished Toor Dal 1kg,Instant Food,Mother Dairy,169.0,4.7,79,0,🫘
+362,Harvest Gold Moong Dal 1kg,Instant Food,Harvest Gold,156.0,4.9,85,15,🫘
+363,Britannia Vacuum Evaporated Iodized 1kg,Instant Food,Britannia,31.0,4.8,96,15,🛒
+364,Dettol Turmeric Powder (Haldi) 200g,Instant Food,Dettol,65.0,4.6,99,15,☁️
+365,Dove Red Chili Powder (Lal Mirch) 200g,Instant Food,Dove,76.0,4.2,77,5,🌶️
+366,Surf Excel Garam Masala Powder 100g,Instant Food,Surf Excel,85.0,4.8,82,0,☁️
+367,Nestlé Mango Pickle 500g,Instant Food,Nestlé,124.0,4.3,95,0,🫙
+368,Colgate Punjabi Masala Papad 200g,Instant Food,Colgate,72.0,4.7,75,0,🫓
+369,Pampers Durum Wheat Penne Pasta 500g,Instant Food,Pampers,105.0,4.2,86,10,🍝
+370,Amul Durum Wheat Fusilli Pasta 500g,Instant Food,Amul,165.0,4.4,88,5,🍝
+371,Mother Dairy Pizza & Pasta Tomato Sauce 300g,Instant Food,Mother Dairy,119.0,4.3,87,5,🍝
+372,Harvest Gold Italian Dried Oregano Seasoning 50g,Instant Food,Harvest Gold,104.0,4.6,82,15,🌿
+373,Britannia Chili Flakes Seasoning 50g,Instant Food,Britannia,93.0,4.5,96,0,🌶️
+374,Dettol Black Sliced Olives 340g,Instant Food,Dettol,228.0,4.5,84,5,🫒
+375,Dove 2-Minute Masala Instant Noodles 420g,Instant Food,Dove,89.0,4.9,93,10,🍜
+376,Surf Excel Fresh Tomato Ketchup 950g,Instant Food,Surf Excel,147.0,4.5,83,15,🍅
+377,Nestlé Veg Mayonnaise Original 250g,Instant Food,Nestlé,103.0,4.3,87,15,🏺
+378,Colgate Dark Soy Sauce 210ml,Instant Food,Colgate,61.0,4.5,86,10,🥫
+379,Pampers Schezwan Chili Sauce 250g,Instant Food,Pampers,102.0,4.4,96,15,🥫
+380,Amul Gold Premium Leaf Tea 500g,Beverages,Amul,305.0,4.6,96,0,☕
+381,Mother Dairy Pure Refined Sugar 1kg,Beverages,Mother Dairy,65.0,4.7,84,5,🍬
+382,Harvest Gold Classic Instant Coffee 100g Jar,Beverages,Harvest Gold,368.0,4.4,95,5,☕
+383,Britannia Original Soft Drink 750ml,Beverages,Britannia,43.0,4.7,98,5,🥤
+384,Dettol Soft Drink 750ml,Beverages,Dettol,44.0,4.8,95,0,🥤
+385,Dove Lemon-Lime Soft Drink 750ml,Beverages,Dove,40.0,4.5,93,10,🥤
+386,Surf Excel Fruit Power Mixed Fruit Juice 1L,Beverages,Surf Excel,140.0,4.3,84,10,🧃
+387,Nestlé Chocolate Syrup 623g,Beverages,Nestlé,259.0,4.3,79,10,🥤
+388,Colgate Energy Drink 250ml Can,Beverages,Colgate,132.0,4.8,80,10,🥤
+389,Pampers Club Soda 750ml,Beverages,Pampers,23.0,4.9,100,10,🥤
+390,Amul India's Magic Masala Chips 50g,Snacks,Amul,22.0,4.4,78,15,🍟
+391,Mother Dairy Classic Salted Chips 50g,Snacks,Mother Dairy,24.0,4.3,82,15,🍟
+392,Harvest Gold Masala Munch 90g,Snacks,Harvest Gold,24.0,4.8,86,0,🛒
+393,Britannia Cheese Nachos Chips 88g,Snacks,Britannia,57.0,4.2,92,0,🧀
+394,Dettol Cheese & Jalapeno Dip 250g,Snacks,Dettol,119.0,4.7,96,10,🧀
+395,Dove Butter Delite Instant Popcorn 150g,Snacks,Dove,48.0,4.8,86,0,🧈
+396,Surf Excel -G Gold Gluco Biscuits 1kg,Snacks,Surf Excel,132.0,4.5,94,10,🍪
+397,Nestlé Good Day Cashew Biscuits 600g,Snacks,Nestlé,159.0,4.4,77,15,🍪
+398,Colgate Rusk Cake Toast 200g,Snacks,Colgate,47.0,4.4,88,0,🍞
+399,Pampers Dark Fantasy Choco Fills 300g,Snacks,Pampers,141.0,4.9,84,15,🛒
+400,Amul Dairy Milk Silk Chocolate 150g,Snacks,Amul,164.0,4.4,92,5,🥛
+401,Mother Dairy Oats & Honey Granola Bar 6s,Snacks,Mother Dairy,224.0,4.5,98,15,🍯
+402,Harvest Gold Protein Bar Chocolate 6s,Snacks,Harvest Gold,322.0,4.7,88,0,🥤
+403,Britannia Solimo Disposable Plastic Party Cups 50pcs,Household,Britannia,138.0,4.6,83,0,🥤
+404,Dettol Vanilla Ice Cream Tub 1L,Frozen Food,Dettol,199.0,4.4,89,5,🧴
+405,Dove Chocolate Ice Cream Cone,Frozen Food,Dove,52.0,4.3,96,10,🥤
+406,Surf Excel Fresh Chocolate Brownie 2pcs,Frozen Food,Surf Excel,117.0,4.9,86,0,🥤
+407,Nestlé Shimla Fresh Red Apple 1kg,Fruits,Nestlé,183.0,4.3,78,15,🍎
+408,Colgate Robusta Fresh Banana 1 Dozen,Fruits,Colgate,56.0,4.3,95,0,🍌
+409,Pampers Nagpur Juicy Oranges 1kg,Fruits,Pampers,87.0,4.4,79,5,🍊
+410,Amul Seedless Black Grapes 500g,Fruits,Amul,110.0,4.7,81,5,🍇
+411,Mother Dairy Fresh Alphonso Mango 1kg,Fruits,Mother Dairy,515.0,4.4,99,5,🥭
+412,Harvest Gold Fresh Lemon (Nimbu) 6pcs,Fruits,Harvest Gold,34.0,4.6,83,5,🍋
+413,Britannia Hybrid Red Tomatoes 1kg,Vegetables,Britannia,45.0,4.6,100,5,🍅
+414,Dettol Fresh Red Onions 1kg,Vegetables,Dettol,42.0,4.8,79,0,🧅
+415,Dove Fresh New Crop Potatoes 1kg,Vegetables,Dove,32.0,4.8,93,10,🥔
+416,Surf Excel Green Capsicum (Shimla Mirch) 500g,Vegetables,Surf Excel,50.0,4.4,79,15,🫑
+417,Nestlé Fresh Green Chillies 100g,Vegetables,Nestlé,16.0,4.7,90,15,🛒
+418,Colgate Fresh Coriander (Dhaniya) 100g,Vegetables,Colgate,17.0,4.6,78,15,🌿
+419,Pampers Fresh Ginger (Adrak) 250g,Vegetables,Pampers,47.0,4.9,76,10,🛒
+420,Amul Garlic (Lahsun) 200g,Vegetables,Amul,52.0,4.9,76,15,🧄
+421,Mother Dairy Crisp Cucumber (Kheera) 500g,Vegetables,Mother Dairy,32.0,4.5,78,15,🥒
+422,Harvest Gold Fresh Spinach (Palak) 250g,Vegetables,Harvest Gold,28.0,4.5,77,10,🥬
+423,Britannia Fresh Carrots (Gajar) 500g,Vegetables,Britannia,38.0,4.2,83,10,🥕
+424,Dettol Frozen Green Peas 500g,Vegetables,Dettol,112.0,4.6,84,15,🫛
+425,Dove Fresh Green Beans 250g,Vegetables,Dove,37.0,4.5,100,0,🫘
+426,Surf Excel Fresh Cauliflower (Gobi) 1pc,Vegetables,Surf Excel,46.0,4.7,99,5,🥦
+427,Nestlé Fresh Mint Leaves (Pudina) 100g,Vegetables,Nestlé,19.0,4.8,88,10,🌿
+428,Colgate Fresh Spring Onion 250g,Vegetables,Colgate,34.0,4.5,98,0,🧅
+429,Pampers Button Mushrooms Pack 200g,Vegetables,Pampers,65.0,4.4,83,10,🍄
+430,Amul French Salad Dressing 250g,Instant Food,Amul,148.0,4.7,90,0,🥗
+431,"Mother Dairy All-round Protection Diapers (M, 44s)",Baby Care,Mother Dairy,695.0,4.3,88,0,👶
+432,Harvest Gold Gentle Baby Wipes (72 Wipes),Baby Care,Harvest Gold,180.0,4.5,79,0,🧻
+433,Britannia Diaper Rash Cream 50g,Baby Care,Britannia,118.0,4.6,85,0,👶
+434,Dettol Waterproof Baby Changing Mat,Baby Care,Dettol,306.0,4.8,99,15,🧺
+435,Dove Diaper Organizer Bag,Baby Care,Dove,695.0,4.7,84,10,👶
+436,Surf Excel No More Tears Baby Shampoo 200ml,Baby Care,Surf Excel,216.0,4.6,81,5,☕
+437,Nestlé Gentle Baby Body Wash 200ml,Baby Care,Nestlé,241.0,4.4,78,10,🧼
+438,Colgate Baby Lotion Moisturizing 200ml,Baby Care,Colgate,588.0,4.5,99,10,🧴
+439,Pampers Gentle Baby Safety Comb & Brush,Baby Care,Pampers,155.0,4.8,92,0,🪮
+440,Amul Gentle Baby Powder 200g,Baby Care,Amul,211.0,4.7,97,10,☁️
+441,Mother Dairy Cerelac Wheat Apple Cereal Stage 1 300g,Baby Care,Mother Dairy,223.0,4.4,99,10,🥣
+442,Harvest Gold Soft Silicone Baby Spoons 2s,Baby Care,Harvest Gold,212.0,4.4,80,5,🥄
+443,Britannia Waterproof Baby Bibs 3s,Baby Care,Britannia,267.0,4.5,79,0,👶
+444,Dettol Feeding Baby Bowls Set,Baby Care,Dettol,277.0,4.6,87,15,🥣
+445,Dove Anti-Colic Baby Bottle 260ml,Baby Care,Dove,513.0,4.3,84,10,🍼
+446,Surf Excel Baby Bottle Liquid Cleanser 500ml,Baby Care,Surf Excel,363.0,4.6,77,0,🍼
+447,Nestlé Bottle Cleaning Brush,Baby Care,Nestlé,151.0,4.7,76,0,🍼
+448,Colgate Disinfectant Surface Floor Cleaner Citrus 1L,Cleaning,Colgate,211.0,4.7,90,15,🧹
+449,Pampers Butterfly Mop & Refill,Cleaning,Pampers,614.0,4.4,91,0,🧈
+450,Amul Glass and Surface Cleaner Spray 500ml,Cleaning,Amul,105.0,4.3,96,15,🧹
+451,Mother Dairy Heavy Duty Floor Wipes 30s,Cleaning,Mother Dairy,148.0,4.4,82,15,🧻
+452,Harvest Gold Kitchen & Cleaning Gloves 1 Pair,Cleaning,Harvest Gold,155.0,4.2,81,10,🧤
+453,Britannia Lemon Dishwash Gel Bottle 500ml,Cleaning,Britannia,136.0,4.7,99,10,🍋
+454,Dettol Sponge Scrub Pad (3 pcs),Cleaning,Dettol,74.0,4.3,90,15,🧽
+455,Dove Kitchen Paper Towel Roll 2s,Cleaning,Dove,105.0,4.5,97,5,🧻
+456,Surf Excel Power Plus Toilet Cleaner Original 1L,Cleaning,Surf Excel,205.0,4.8,100,10,🫙
+457,Nestlé Heavy Duty Toilet Brush,Cleaning,Nestlé,166.0,4.8,76,15,🫙
+458,Colgate Fresh Guard Bathroom Cleaner 750ml,Cleaning,Colgate,131.0,4.8,85,15,🧹
+459,Pampers Easy Wash Detergent Powder 1kg,Cleaning,Pampers,155.0,4.7,88,10,☁️
+460,Amul Matic Top Load Liquid Detergent 1L,Cleaning,Amul,243.0,4.2,85,5,🧺
+461,Mother Dairy After Wash Fabric Conditioner 860ml,Cleaning,Mother Dairy,268.0,4.6,97,10,🧴
+462,Harvest Gold Oxi Action Fabric Stain Remover 200g,Cleaning,Harvest Gold,148.0,4.8,82,15,✨
+463,Britannia Laundry Wash Bags 2s,Cleaning,Britannia,194.0,4.6,87,10,🛍️
+464,Dettol Microfiber Cleaning Cloths 4pcs,Cleaning,Dettol,224.0,4.4,99,5,🧹
+465,Dove Garbage Bags Roll (30 pcs),Cleaning,Dove,111.0,4.6,91,5,🛍️
+466,Surf Excel Surface Disinfectant Spray 170g,Cleaning,Surf Excel,186.0,4.4,98,5,✨
+467,Nestlé Anti-Dandruff Shampoo 340ml,Personal Care,Nestlé,311.0,4.3,81,5,🧴
+468,Colgate Paris Total Repair 5 Conditioner 175ml,Personal Care,Colgate,243.0,4.7,95,0,🧴
+469,Pampers Walnut Hair Serum 100ml,Personal Care,Pampers,229.0,4.7,90,15,💧
+470,Amul Advansed Coconut Hair Oil 300ml,Personal Care,Amul,163.0,4.7,89,10,🫙
+471,Mother Dairy Total Advanced Health Toothpaste 150g,Personal Care,Mother Dairy,157.0,4.6,79,15,🪥
+472,Harvest Gold Soft Toothbrush 3s Pack,Personal Care,Harvest Gold,110.0,4.5,84,10,🧹
+473,Britannia Cool Mint Mouthwash 250ml,Personal Care,Britannia,178.0,4.4,77,10,🌿
+474,Dettol Dental Floss Mint 50m,Personal Care,Dettol,145.0,4.2,86,10,🌿
+475,Dove Purifying Neem Face Wash 150ml,Personal Care,Dove,166.0,4.8,77,15,🧼
+476,Surf Excel Super Light Gel Moisturizer 100g,Personal Care,Surf Excel,249.0,4.6,100,0,🧴
+477,Nestlé Sun Protect Sunscreen SPF 50 125ml,Personal Care,Nestlé,413.0,4.8,95,5,☀️
+478,Colgate 10% Niacinamide Face Serum 30ml,Personal Care,Colgate,497.0,4.5,79,0,💧
+479,Pampers Cream Beauty Bathing Bar 125g (3 Pack),Personal Care,Pampers,217.0,4.8,85,0,🧴
+480,Amul Deep Moisture Body Wash 250ml,Personal Care,Amul,200.0,4.3,82,15,🧼
+481,Mother Dairy Cocoa Body Lotion 400ml,Personal Care,Mother Dairy,413.0,4.6,94,5,🧴
+482,Harvest Gold Foamy Lemon Shaving Cream 200g,Personal Care,Harvest Gold,141.0,4.8,87,15,🍋
+483,Britannia Mach3 Men's Shaving Razor,Personal Care,Britannia,452.0,4.7,76,10,🪒
+484,Dettol Deep Impact Aftershave Lotion 100ml,Personal Care,Dettol,239.0,4.3,96,15,🧴
+485,Dove Liquid Handwash Pump Bottle 200ml,Personal Care,Dove,89.0,4.7,96,5,🍼
+486,Surf Excel Liquid Handwash Refill 1.5L,Personal Care,Surf Excel,250.0,4.6,79,10,🧼
+487,Nestlé Instant Hand Sanitizer 200ml,Personal Care,Nestlé,99.0,4.7,96,15,🧴
+488,Colgate Facial Tissue Box 200 Pulls,Personal Care,Colgate,127.0,4.7,77,10,🧻
+489,Pampers White Sandwich Bread 400g,Bakery,Pampers,43.0,4.7,85,5,🍞
+490,Amul Brown Bread 400g,Bakery,Amul,53.0,4.8,98,0,🍞
+491,Mother Dairy Garlic Bread 200g,Bakery,Mother Dairy,71.0,4.5,86,0,🍞
+492,Harvest Gold 100% Atta Whole Wheat Bread 400g,Bakery,Harvest Gold,50.0,4.3,81,10,🍞
+493,Britannia Pizza Base Crusts 2pcs,Bakery,Britannia,53.0,4.5,82,5,🍕
+494,Dettol Fresh Milk Pav 6pcs,Bakery,Dettol,24.0,4.4,100,0,🥛
+495,Dove Pasteurised Salted Butter 100g,Dairy,Dove,61.0,4.6,98,0,🧈
+496,Surf Excel Pasteurised Salted Butter 500g,Dairy,Surf Excel,302.0,4.8,94,5,🧈
+497,Nestlé Taaza Toned Fresh Milk 500ml,Dairy,Nestlé,30.0,4.3,80,5,🥛
+498,Colgate Gold Full Cream Milk 1L,Dairy,Colgate,74.0,4.2,86,5,🥛
+499,Pampers Processed Cheese Slices 200g (10s),Dairy,Pampers,173.0,4.6,99,15,🧀
+500,Amul Processed Cheese Block 200g,Dairy,Amul,131.0,4.4,100,15,🧀
+501,Mother Dairy Diced Mozzarella Cheese 200g,Dairy,Mother Dairy,164.0,4.3,96,15,🧀
+502,Harvest Gold Classic Fresh Curd (Dahi) 400g,Dairy,Harvest Gold,47.0,4.4,87,15,🥣
+503,Britannia Malai Paneer 200g,Dairy,Britannia,109.0,4.8,100,5,🧀
+504,Dettol Pure Cow Ghee 500ml,Dairy,Dettol,424.0,4.2,90,10,🫙
+505,Dove Greek Yogurt Plain 100g,Dairy,Dove,53.0,4.3,91,0,🥣
+506,Surf Excel Greek Yogurt Blueberry 85g,Dairy,Surf Excel,59.0,4.7,83,15,🥣
+507,Nestlé White Eggs 6pcs,Breakfast,Nestlé,56.0,4.3,88,0,🥚
+508,Colgate Organic Farm Brown Eggs 6pcs,Breakfast,Colgate,89.0,4.4,89,10,🥚
+509,Pampers Mixed Fruit Jam 500g,Breakfast,Pampers,195.0,4.5,87,10,🍓
+510,Amul Mango Sweet Jam 500g,Breakfast,Amul,155.0,4.9,86,5,🍓
+511,Mother Dairy Hazelnut Cocoa Spread 350g,Breakfast,Mother Dairy,345.0,4.9,97,10,🥜
+512,Harvest Gold Crunchy Peanut Butter 1kg,Breakfast,Harvest Gold,397.0,4.3,84,15,🧈
+513,Britannia Original Corn Flakes 475g,Breakfast,Britannia,216.0,4.3,97,15,🛒
+514,Dettol Chocos Cereal 375g,Breakfast,Dettol,191.0,4.2,77,0,🥣
+515,Dove Rolled Oats 1kg,Breakfast,Dove,186.0,4.8,92,15,🥣
+516,Surf Excel Pure Honey 500g,Breakfast,Surf Excel,196.0,4.4,84,0,🍯
+517,Nestlé Chia Seeds 250g,Breakfast,Nestlé,165.0,4.5,100,15,🌾
+518,Colgate Raw Almonds 250g,Breakfast,Colgate,239.0,4.8,90,0,🥜
+519,Pampers Fresh Berries Mix 125g,Breakfast,Pampers,305.0,4.6,97,5,🛒
+520,Amul Shudh Chakki Atta 5kg,Instant Food,Amul,237.0,4.2,86,5,🌾
+521,Mother Dairy Sunlite Sunflower Oil 1L,Instant Food,Mother Dairy,155.0,4.3,96,0,🫙
+522,Harvest Gold Premium Kachi Ghani Mustard Oil 1L,Instant Food,Harvest Gold,169.0,4.5,91,0,🫙
+523,Britannia Basmati Rice Feast 1kg,Instant Food,Britannia,142.0,4.5,95,15,🌾
+524,Dettol Unpolished Toor Dal 1kg,Instant Food,Dettol,197.0,4.4,75,10,🫘
+525,Dove Moong Dal 1kg,Instant Food,Dove,170.0,4.4,98,0,🫘
+526,Surf Excel Vacuum Evaporated Iodized 1kg,Instant Food,Surf Excel,32.0,4.7,85,5,🛒
+527,Nestlé Turmeric Powder (Haldi) 200g,Instant Food,Nestlé,50.0,4.6,95,5,☁️
+528,Colgate Red Chili Powder (Lal Mirch) 200g,Instant Food,Colgate,75.0,4.7,97,15,🌶️
+529,Pampers Garam Masala Powder 100g,Instant Food,Pampers,85.0,4.8,77,15,☁️
+530,Amul Mango Pickle 500g,Instant Food,Amul,109.0,4.3,100,5,🫙
+531,Mother Dairy Punjabi Masala Papad 200g,Instant Food,Mother Dairy,82.0,4.4,84,15,🫓
+532,Harvest Gold Durum Wheat Penne Pasta 500g,Instant Food,Harvest Gold,126.0,4.6,83,0,🍝
+533,Britannia Durum Wheat Fusilli Pasta 500g,Instant Food,Britannia,180.0,4.3,86,0,🍝
+534,Dettol Pizza & Pasta Tomato Sauce 300g,Instant Food,Dettol,145.0,4.4,78,10,🍝
+535,Dove Italian Dried Oregano Seasoning 50g,Instant Food,Dove,102.0,4.5,89,15,🌿
+536,Surf Excel Chili Flakes Seasoning 50g,Instant Food,Surf Excel,85.0,4.3,97,15,🌶️
+537,Nestlé Black Sliced Olives 340g,Instant Food,Nestlé,197.0,4.8,83,0,🫒
+538,Colgate 2-Minute Masala Instant Noodles 420g,Instant Food,Colgate,107.0,4.3,94,5,🍜
+539,Pampers Fresh Tomato Ketchup 950g,Instant Food,Pampers,144.0,4.4,77,10,🍅
+540,Amul Veg Mayonnaise Original 250g,Instant Food,Amul,98.0,4.4,94,15,🏺
+541,Mother Dairy Dark Soy Sauce 210ml,Instant Food,Mother Dairy,62.0,4.5,89,0,🥫
+542,Harvest Gold Schezwan Chili Sauce 250g,Instant Food,Harvest Gold,95.0,4.8,94,15,🥫
+543,Britannia Gold Premium Leaf Tea 500g,Beverages,Britannia,305.0,4.9,76,0,☕
+544,Dettol Pure Refined Sugar 1kg,Beverages,Dettol,61.0,4.5,91,5,🍬
+545,Dove Classic Instant Coffee 100g Jar,Beverages,Dove,403.0,4.3,94,15,☕
+546,Surf Excel Original Soft Drink 750ml,Beverages,Surf Excel,36.0,4.2,99,10,🥤
+547,Nestlé Soft Drink 750ml,Beverages,Nestlé,40.0,4.9,76,5,🥤
+548,Colgate Lemon-Lime Soft Drink 750ml,Beverages,Colgate,44.0,4.9,86,15,🥤
+549,Pampers Fruit Power Mixed Fruit Juice 1L,Beverages,Pampers,141.0,4.6,91,10,🧃
+550,Amul Chocolate Syrup 623g,Beverages,Amul,234.0,4.7,82,0,🥤
+551,Mother Dairy Energy Drink 250ml Can,Beverages,Mother Dairy,113.0,4.3,91,15,🥤
+552,Harvest Gold Club Soda 750ml,Beverages,Harvest Gold,23.0,4.3,99,10,🥤
+553,Britannia India's Magic Masala Chips 50g,Snacks,Britannia,22.0,4.4,94,10,🍟
+554,Dettol Classic Salted Chips 50g,Snacks,Dettol,22.0,4.9,81,0,🍟
+555,Dove Masala Munch 90g,Snacks,Dove,19.0,4.3,80,15,🛒
+556,Surf Excel Cheese Nachos Chips 88g,Snacks,Surf Excel,60.0,4.8,85,10,🧀
+557,Nestlé Cheese & Jalapeno Dip 250g,Snacks,Nestlé,128.0,4.6,84,10,🧀
+558,Colgate Butter Delite Instant Popcorn 150g,Snacks,Colgate,52.0,4.7,97,5,🧈
+559,Pampers -G Gold Gluco Biscuits 1kg,Snacks,Pampers,137.0,4.6,78,5,🍪
+560,Amul Good Day Cashew Biscuits 600g,Snacks,Amul,154.0,4.4,90,0,🍪
+561,Mother Dairy Rusk Cake Toast 200g,Snacks,Mother Dairy,40.0,4.6,89,5,🍞
+562,Harvest Gold Dark Fantasy Choco Fills 300g,Snacks,Harvest Gold,163.0,4.3,84,15,🛒
+563,Britannia Dairy Milk Silk Chocolate 150g,Snacks,Britannia,210.0,4.7,91,15,🥛
+564,Dettol Oats & Honey Granola Bar 6s,Snacks,Dettol,249.0,4.8,77,5,🍯
+565,Dove Protein Bar Chocolate 6s,Snacks,Dove,356.0,4.6,89,15,🥤
+566,Surf Excel Solimo Disposable Plastic Party Cups 50pcs,Household,Surf Excel,132.0,4.4,99,5,🥤
+567,Nestlé Vanilla Ice Cream Tub 1L,Frozen Food,Nestlé,203.0,4.3,91,0,🧴
+568,Colgate Chocolate Ice Cream Cone,Frozen Food,Colgate,52.0,4.6,84,5,🥤
+569,Pampers Fresh Chocolate Brownie 2pcs,Frozen Food,Pampers,104.0,4.9,82,10,🥤
+570,Amul Shimla Fresh Red Apple 1kg,Fruits,Amul,213.0,4.6,84,0,🍎
+571,Mother Dairy Robusta Fresh Banana 1 Dozen,Fruits,Mother Dairy,59.0,4.6,92,10,🍌
+572,Harvest Gold Nagpur Juicy Oranges 1kg,Fruits,Harvest Gold,89.0,4.4,92,0,🍊
+573,Britannia Seedless Black Grapes 500g,Fruits,Britannia,126.0,4.3,93,5,🍇
+574,Dettol Fresh Alphonso Mango 1kg,Fruits,Dettol,428.0,4.6,94,10,🥭
+575,Dove Fresh Lemon (Nimbu) 6pcs,Fruits,Dove,35.0,4.6,75,0,🍋
+576,Surf Excel Hybrid Red Tomatoes 1kg,Vegetables,Surf Excel,35.0,4.6,93,10,🍅
+577,Nestlé Fresh Red Onions 1kg,Vegetables,Nestlé,49.0,4.7,88,0,🧅
+578,Colgate Fresh New Crop Potatoes 1kg,Vegetables,Colgate,34.0,4.6,84,10,🥔
+579,Pampers Green Capsicum (Shimla Mirch) 500g,Vegetables,Pampers,57.0,4.8,96,15,🫑
+580,Amul Fresh Green Chillies 100g,Vegetables,Amul,15.0,4.3,76,5,🛒
+581,Mother Dairy Fresh Coriander (Dhaniya) 100g,Vegetables,Mother Dairy,15.0,4.5,81,10,🌿
+582,Harvest Gold Fresh Ginger (Adrak) 250g,Vegetables,Harvest Gold,49.0,4.4,97,10,🛒
+583,Britannia Garlic (Lahsun) 200g,Vegetables,Britannia,56.0,4.8,87,5,🧄
+584,Dettol Crisp Cucumber (Kheera) 500g,Vegetables,Dettol,32.0,4.6,78,10,🥒
+585,Dove Fresh Spinach (Palak) 250g,Vegetables,Dove,24.0,4.3,89,5,🥬
+586,Surf Excel Fresh Carrots (Gajar) 500g,Vegetables,Surf Excel,33.0,4.2,87,15,🥕
+587,Nestlé Frozen Green Peas 500g,Vegetables,Nestlé,107.0,4.8,80,10,🫛
+588,Colgate Fresh Green Beans 250g,Vegetables,Colgate,41.0,4.7,81,5,🫘
+589,Pampers Fresh Cauliflower (Gobi) 1pc,Vegetables,Pampers,42.0,4.6,90,10,🥦
+590,Amul Fresh Mint Leaves (Pudina) 100g,Vegetables,Amul,19.0,4.3,87,15,🌿
+591,Mother Dairy Fresh Spring Onion 250g,Vegetables,Mother Dairy,36.0,4.4,86,0,🧅
+592,Harvest Gold Button Mushrooms Pack 200g,Vegetables,Harvest Gold,59.0,4.5,95,15,🍄
+593,Britannia French Salad Dressing 250g,Instant Food,Britannia,123.0,4.2,78,15,🥗
+594,"Dettol All-round Protection Diapers (M, 44s)",Baby Care,Dettol,704.0,4.4,86,15,👶
+595,Dove Gentle Baby Wipes (72 Wipes),Baby Care,Dove,162.0,4.5,93,5,🧻
+596,Surf Excel Diaper Rash Cream 50g,Baby Care,Surf Excel,111.0,4.4,87,15,👶
+597,Nestlé Waterproof Baby Changing Mat,Baby Care,Nestlé,338.0,4.4,94,0,🧺
+598,Colgate Diaper Organizer Bag,Baby Care,Colgate,562.0,4.3,86,10,👶
+599,Pampers No More Tears Baby Shampoo 200ml,Baby Care,Pampers,229.0,4.5,79,5,☕
+600,Amul Gentle Baby Body Wash 200ml,Baby Care,Amul,238.0,4.5,76,0,🧼
