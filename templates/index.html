@@ -1,1 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Grocery Recommendation System</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
 
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="brand-section">
+                <div class="app-logo">
+                    <span class="logo-icon">🛒</span>
+                    <span class="logo-text">SmartGrocery</span>
+                </div>
+                <div class="header-titles">
+                    <h1>Recommendation System</h1>
+                    <span class="ai-badge">⚡ Real-Life Combo AI Engine</span>
+                </div>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="searchInput" placeholder="Search products, brands (e.g. Bread, Toothpaste, Diapers, Pasta)...">
+                <button id="clearSearchBtn" class="clear-search hidden">✕</button>
+            </div>
+
+            <!-- Cart Trigger Button -->
+            <div class="nav-cart-btn" id="navCartBtn">
+                <span class="cart-icon">🛒</span>
+                <div class="cart-info">
+                    <span class="cart-label">My Cart</span>
+                    <span class="cart-count-badge" id="navCartCount">0 Items</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Quick Preset Testing Banner (All 8 Requested Test Presets) -->
+    <div class="preset-banner">
+        <div class="container">
+            <span class="preset-label">💡 Test Intelligent Real-Life Presets:</span>
+            <div class="preset-buttons">
+                <button class="preset-btn" onclick="applyPreset('pasta_meal')">🍝 Complete Meal (Pasta + Sauce)</button>
+                <button class="preset-btn" onclick="applyPreset('baby_care')">👶 Baby Care (Diapers)</button>
+                <button class="preset-btn" onclick="applyPreset('toothpaste')">🪥 Oral Hygiene (Toothpaste)</button>
+                <button class="preset-btn" onclick="applyPreset('cross_category')">🥪 Breakfast Feast (Bread + Eggs + Cheese)</button>
+                <button class="preset-btn" onclick="applyPreset('indian_basket')">🍲 Indian Staple (Rice + Dal + Oil + Salt)</button>
+                <button class="preset-btn" onclick="applyPreset('cleaning_basket')">🧹 Home Cleaning (Floor + Bathroom Cleaner)</button>
+                <button class="preset-btn" onclick="applyPreset('party_basket')">🍿 Party Night (Chips + Cola + Chocolate)</button>
+                <button class="preset-btn" onclick="applyPreset('healthy_basket')">🥣 Healthy Fitness (Oats + Banana + Yogurt)</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Category Filter Ribbon -->
+    <nav class="category-ribbon">
+        <div class="container">
+            <div class="category-scroll" id="categoryScroll">
+                <!-- Dynamically populated categories -->
+                <button class="cat-pill active" data-category="All">🛒 All Products</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="container main-layout">
+        
+        <!-- Left Section: Catalogue Grid -->
+        <section class="catalogue-section">
+            <div class="section-header">
+                <div class="results-info">
+                    <h2 id="catalogueTitle">All Products</h2>
+                    <span class="product-count" id="productCountTag">Loading items...</span>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="productsGrid">
+                <!-- Dynamically rendered product cards -->
+                <div class="loading-state">
+                    <div class="spinner"></div>
+                    <p>Loading catalogue...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Right Section: Selected Cart & Recommendations Side Panel -->
+        <aside class="sidebar-section">
+            
+            <!-- Cart Box -->
+            <div class="side-card cart-box" id="sideCartCard">
+                <div class="side-card-header">
+                    <h3>🛒 Selected Products (<span id="cartItemCount">0</span>)</h3>
+                    <button class="btn-text-danger" id="clearCartBtn" onclick="clearCart()">Clear All</button>
+                </div>
+
+                <!-- Selected Cart Items List -->
+                <div class="cart-items-list" id="cartItemsList">
+                    <div class="empty-cart-state">
+                        <span class="empty-icon">🛍️</span>
+                        <p>Your cart is empty.</p>
+                        <small>Add items from the catalogue or click a preset above to test real-life AI recommendations!</small>
+                    </div>
+                </div>
+
+                <!-- Cart Action Footer -->
+                <div class="cart-footer">
+                    <div class="cart-total-row">
+                        <span>Cart Subtotal:</span>
+                        <strong id="cartSubtotal">₹0.00</strong>
+                    </div>
+                    <button class="btn-recommend" id="generateRecBtn" onclick="fetchRecommendations()">
+                        <span class="btn-sparkle">✨</span> Generate Recommendations
+                    </button>
+                </div>
+            </div>
+
+            <!-- Recommendations Box -->
+            <div class="side-card recommendations-box">
+                <div class="side-card-header">
+                    <h3>🎯 AI Recommendations</h3>
+                    <span class="rec-badge" id="recBadge">Top Matches</span>
+                </div>
+
+                <!-- Recommendation Container -->
+                <div class="rec-container" id="recommendationsContainer">
+                    <div class="rec-placeholder">
+                        <span class="placeholder-icon">🤖</span>
+                        <p>Select products in your cart and click <strong>"Generate Recommendations"</strong> to see AI-powered suggestions with confidence scores.</p>
+                    </div>
+                </div>
+            </div>
+
+        </aside>
+
+    </main>
+
+    <!-- Cart Preview Modal Box -->
+    <div class="modal-overlay hidden" id="cartModalOverlay">
+        <div class="cart-modal">
+            <div class="modal-header">
+                <div class="modal-title-group">
+                    <span class="modal-icon">🛒</span>
+                    <h3>Your Cart Preview (<span id="modalCartItemCount">0</span>)</h3>
+                </div>
+                <button class="modal-close-btn" id="closeCartModalBtn">✕</button>
+            </div>
+            
+            <div class="modal-body">
+                <div class="modal-cart-items" id="modalCartItemsList">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <div class="modal-total-row">
+                    <span>Subtotal:</span>
+                    <strong id="modalCartSubtotal">₹0.00</strong>
+                </div>
+                <div class="modal-action-buttons">
+                    <button class="btn-secondary" onclick="clearCart()">Clear Cart</button>
+                    <button class="btn-recommend" id="modalGenerateRecBtn" onclick="fetchRecommendationsFromModal()">
+                        ✨ Generate Recommendations
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p><strong>Smart Product Recommendation System</strong> — Real-World Usage Intent & Collaborative Engine.</p>
+            <p><small>Algorithm: Hybrid Item-Item Cosine Similarity & Use-Case Rule Intent Graph.</small></p>
+        </div>
+    </footer>
+
+    <!-- App Script -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
